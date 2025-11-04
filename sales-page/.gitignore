@@ -1,0 +1,60 @@
+# Dependencies
+/vendor/
+composer.phar
+composer.lock
+
+# Environment & Configuration
+.env
+src/config/config.php
+
+# IDE & Editor
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+/logs/
+/data/logs/
+
+# Cache
+/cache/
+/tmp/
+*.cache
+
+# Database
+*.sql
+*.sqlite
+*.db
+
+# Uploads & Data
+/data/uploads/
+/public/uploads/
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Desktop.ini
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Sensitive files
+/config/credentials.php
+/config/secrets.php
+private_keys/
+*.pem
+*.key
+
+# Test files
+/tests/coverage/
+.phpunit.result.cache
