@@ -25,6 +25,7 @@ from app.api.middleware.rate_limiter import rate_limit_middleware
 from app.core.config import settings
 from app.core.recognition_engine import RecognitionEngine
 from app.api.services.config_sync_service import config_sync_service
+from app.api import whatsapp
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
@@ -139,6 +140,7 @@ app.include_router(unknown_config.router, prefix="/api/v1/unknown-detection", ta
 app.include_router(system.router, prefix="/api/v1/system", tags=["System"])
 app.include_router(webrtc_proxy.router, prefix="/api/v1/webrtc", tags=["WebRTC"])
 app.include_router(websocket.router, tags=["WebSocket"])
+app.include_router(whatsapp.router, tags=["WhatsApp"])
 # Routers comentados - módulos não existem
 # app.include_router(streams.router, prefix="/api/v1/streams", tags=["Streams"])
 # app.include_router(unknown_people.router, prefix="/api/v1/unknown", tags=["Unknown People"])
